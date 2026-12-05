@@ -177,10 +177,10 @@ footer .in{display:grid;gap:36px}
       <a href="#methodik">So vergleichen wir</a>
       <a href="https://reviewtobuyonline.pages.dev/produktvergleiche.html">Alle Kategorien</a>
     </nav>
-    <form class="search" role="search" id="sf">
+    <form class="search" role="search" id="sf" action="suche.html" method="get">
       <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-      <label for="q" class="sr">Modell suchen</label>
-      <input id="q" type="search" placeholder="Suchen" autocomplete="off">
+      <label for="q" class="sr">Website durchsuchen</label>
+      <input id="q" name="q" type="search" placeholder="Suchen" autocomplete="off">
     </form>
   </div>
 </header>
@@ -365,7 +365,6 @@ document.querySelectorAll('thead th[data-k] button').forEach(b=>b.addEventListen
 document.querySelectorAll('.fbtn').forEach(b=>b.addEventListener('click',()=>setF(b.dataset.f)));
 const qi=document.getElementById('q');
 qi.addEventListener('input',()=>{q=qi.value.trim().toLowerCase();draw()});
-document.getElementById('sf').addEventListener('submit',e=>{e.preventDefault();document.getElementById('vergleich').scrollIntoView()});
 draw();
 }
 </script>
