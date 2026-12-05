@@ -160,36 +160,32 @@ footer .in{display:grid;gap:36px}
 .legal{border-top:1px solid #4d3a33;padding-top:20px;font-size:12px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:1020px){.pdp .in{grid-template-columns:72px minmax(0,1fr)}.info{grid-column:1/-1}.top .in{grid-template-columns:minmax(0,1fr) auto}.nav{grid-column:1/-1;grid-row:2;justify-content:flex-start;margin:0 -12px}.search{justify-self:end}}
 @media(max-width:700px){.pdp .in{grid-template-columns:minmax(0,1fr)}.thumbs{display:none}.stage{order:1}.info{order:3}.search{width:100%;grid-column:1/-1}.top .in{gap:4px 12px;padding-block:8px}.fcols{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}.head .r{text-align:left}table{min-width:640px;font-size:13.5px}th,td{padding:14px 12px}tbody th{min-width:160px}.mini span:first-child{width:36px;height:36px}}
-/* Suche: Ergebnisliste */
-.rtbo .sres{margin:8px 0 28px}
-.rtbo .sres li{padding:16px 0;font-size:inherit;border-bottom:1px solid var(--line)}
-.rtbo .sres li:first-child{border-top:1px solid var(--line)}
-.rtbo .sres a{font-size:18px;font-weight:500}
-.rtbo .sres p{margin:6px 0 0;color:var(--mute);font-size:15px}
-.rtbo .snote{color:var(--mute);font-size:14px}
 </style>
 <style>
 /* Seiteninhalt: ergänzt den Stil von handventilatoren.html (Variablen, Schriften, Kopf, Fuß, Buttons und Chips kommen aus dem Block davor) */
 .rtbo img{border:0;max-width:100%;height:auto}
 .rtbo .w{box-sizing:content-box;max-width:1240px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .rtbo h1,.rtbo h2,.rtbo h3{color:var(--ink)}
-.rtbo h1{margin-bottom:20px;text-wrap:balance}
-.rtbo h2{margin-bottom:28px;text-wrap:balance}
+.rtbo h1{margin-bottom:12px;text-wrap:balance;-webkit-hyphens:auto;hyphens:auto}
+.rtbo h2{margin-bottom:32px;text-wrap:balance}
 .rtbo h3,.rtbo h2.kt{font-size:20px;line-height:1.2;margin-bottom:10px}
 .rtbo h4{margin:20px 0 8px;font:500 12px/1.3 Poppins,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
 .rtbo section{padding-block:clamp(48px,6vw,88px)}
 .rtbo [id]{scroll-margin-top:96px}
 .rtbo .buy,.rtbo .buy:hover{background:transparent;color:var(--ink)}
 .rtbo .cmp,.rtbo .cmp:hover{background:var(--stage)}
-.rtbo .hero{padding-block:clamp(28px,4vw,64px)}
+.rtbo .hero{padding-block:28px clamp(28px,4vw,64px)}
+.rtbo>section:first-of-type{padding-top:28px}
 .rtbo .hero .w{display:grid;gap:32px}
-.rtbo .zur{padding-top:20px}
-.rtbo .zur a{display:inline-flex;align-items:center;min-height:44px;font-size:12.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute);text-decoration:none}
+.rtbo .zur{padding-top:16px}
+.rtbo .zur a{display:inline-flex;align-items:center;min-height:44px;font-size:12.5px;font-weight:500;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);text-decoration:none}
 .rtbo .zur a:hover{color:var(--ink)}
-.rtbo .zur+.hero{padding-top:12px}
+.rtbo .zur+.hero{padding-top:0}
 .rtbo .note{display:block;background:var(--stage);padding:16px 20px;margin:24px 0 0;font-size:13px;line-height:1.55;color:var(--mute);max-width:64ch}
 .rtbo .cmp .note{background:var(--bg)}
 .rtbo .lead{color:var(--mute);margin-bottom:32px}
+/* Fließtext wie p.mute in der Referenz */
+.rtbo .hero p,.rtbo section>.w>p,.rtbo section>.w>div>p{color:var(--mute)}
 .rtbo .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
 /* Buttons wie in der Referenz: Kauf-Links (Affiliate) wie .btn.buy in Orange, alle anderen wie .btn.line */
 .rtbo a.btn{display:inline-flex;background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
@@ -199,9 +195,9 @@ footer .in{display:grid;gap:36px}
 .rtbo a.btn[rel~=sponsored]:hover{background:var(--ctahover)}
 .rtbo a.btn.sm{min-height:42px;padding:10px 16px;font-size:12px;white-space:nowrap}
 .rtbo .btn svg{width:15px;height:15px;flex:none}
-/* Chips wie .chip in der Referenz */
+/* Chips wie .chip.on in der Referenz (so werden sie dort angezeigt) */
 .rtbo .tag{position:static}
-.rtbo p.tag,.rtbo span.tag{display:inline-block;margin:0 0 12px;padding:7px 12px;font-size:12.5px;line-height:1.3;text-transform:none;letter-spacing:0;border:1px solid var(--line);background:transparent;color:var(--mute)}
+.rtbo p.tag,.rtbo span.tag{display:inline-block;margin:0 0 12px;padding:7px 12px;font-size:12.5px;line-height:1.65;text-transform:none;letter-spacing:0;border:1px solid var(--cta);background:transparent;color:var(--cta)}
 .rtbo td.tag{border-width:0 0 1px;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
 /* Karten */
 .rtbo .items{display:grid;gap:44px 28px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
@@ -249,11 +245,18 @@ footer .in{display:grid;gap:36px}
 .rtbo .end strong{font-weight:600}
 /* Rechtstexte */
 main.rtbo.legal{display:block;border-top:0;padding-top:0;font-size:inherit}
-.rtbo.legal section{padding-top:clamp(36px,5vw,64px)}
-.rtbo.legal .w>*{max-width:72ch}
+.rtbo.legal section{padding-top:28px}
+.rtbo.legal .w>*{max-width:64ch}
 .rtbo.legal h2{font-size:20px;line-height:1.2;margin:36px 0 10px}
 .rtbo.legal a{text-underline-offset:3px}
-@media(min-width:860px){.rtbo .hero .w.two{grid-template-columns:1.1fr 1fr;align-items:center;gap:48px}.rtbo .buy .w{grid-template-columns:1fr 1.2fr;align-items:start}}
+/* Suche: Ergebnisliste */
+.rtbo .sres{margin:8px 0 28px}
+.rtbo .sres li{padding:16px 0;font-size:inherit;border-bottom:1px solid var(--line)}
+.rtbo .sres li:first-child{border-top:1px solid var(--line)}
+.rtbo .sres a{font-size:18px;font-weight:500}
+.rtbo .sres p{margin:6px 0 0;color:var(--mute);font-size:15px}
+.rtbo .snote{color:var(--mute);font-size:14px}
+@media(min-width:860px){.rtbo .hero .w.two{grid-template-columns:1.1fr 1fr;align-items:start;gap:48px}.rtbo .buy .w{grid-template-columns:1fr 1.2fr;align-items:start}}
 @media(max-width:700px){.rtbo .hint{display:block}.rtbo tbody th{min-width:160px;white-space:normal}.rtbo .tipps>div{padding:20px}}
 </style>
 </head>
