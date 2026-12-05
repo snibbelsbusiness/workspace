@@ -184,6 +184,10 @@ footer .in{display:grid;gap:36px}
 .rtbo .note{display:block;background:var(--stage);padding:16px 20px;margin:24px 0 0;font-size:13px;line-height:1.55;color:var(--mute);max-width:64ch}
 .rtbo .cmp .note{background:var(--bg)}
 .rtbo .lead{color:var(--mute);margin-bottom:32px}
+/* Meta-Zeile über der h1 wie p.eyebrow in der Referenz, Einleitung darunter wie p.mute (14px) */
+.rtbo p.eyebrow{margin:0 0 8px;max-width:none;font-size:12.5px;line-height:1.65;color:var(--mute)}
+.rtbo h1+p{font-size:14px;color:var(--mute)}
+.rtbo>section:first-of-type{padding-bottom:64px}
 /* Fließtext wie p.mute in der Referenz */
 .rtbo .hero p,.rtbo section>.w>p,.rtbo section>.w>div>p{color:var(--mute)}
 .rtbo .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
@@ -197,7 +201,7 @@ footer .in{display:grid;gap:36px}
 .rtbo .btn svg{width:15px;height:15px;flex:none}
 /* Chips wie .chip.on in der Referenz (so werden sie dort angezeigt) */
 .rtbo .tag{position:static}
-.rtbo p.tag,.rtbo span.tag{display:inline-block;margin:0 0 12px;padding:7px 12px;font-size:12.5px;line-height:1.65;text-transform:none;letter-spacing:0;border:1px solid var(--cta);background:transparent;color:var(--cta)}
+.rtbo p.tag,.rtbo span.tag{display:inline-block;max-width:none;margin:0 0 12px;padding:7px 12px;font-size:12.5px;line-height:1.65;text-transform:none;letter-spacing:0;border:1px solid var(--cta);background:transparent;color:var(--cta)}
 .rtbo td.tag{border-width:0 0 1px;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
 /* Karten */
 .rtbo .items{display:grid;gap:44px 28px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
@@ -285,7 +289,7 @@ main.rtbo.legal{display:block;border-top:0;padding-top:0;font-size:inherit}
 <symbol id="rtbo-k" viewBox="0 0 24 24"><path d="M3 12.5l6 6L21 6" fill="none" style="stroke:var(--green)" stroke-width="2.6"/></symbol>
 <symbol id="rtbo-a" viewBox="0 0 24 24"><path d="M5 19L18 6M8 5h11v11" fill="none" stroke="currentColor" stroke-width="2.4"/></symbol>
 </defs></svg>
-<section class="pick"><div class="w"><h1>Produktvergleiche</h1><p>Mehrere Modelle nebeneinander, damit du leichter das passende findest.</p><div class="items" style="margin-top:28px"><article id="handventilatoren"><svg class="ic" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="url(#rtbo-g)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><circle cx="60" cy="46" r="36"/><path d="M60 46c-4-14 2-26 12-26 6 10 0 20-12 26zm0 0c14-4 26 2 26 12-10 6-20 0-26-12zm0 0c4 14-2 26-12 26-6-10 0-20 12-26zm0 0c-14 4-26-2-26-12 10-6 20 0 26 12z" stroke-width="5"/><path d="M60 84v26M44 112h32"/></g></svg><p class="tag">Produktvergleich mit 5 Modellen</p><h2 class="kt">Handventilatoren 2026</h2><p>Fünf Modelle für unterwegs, mit Vergleichstabelle, Kauftipps und Fazit.</p><a class="btn" href="handventilatoren.html">Zum Vergleich</a></article>
+<section class="pick"><div class="w"><p class="eyebrow">Produktvergleiche · Aktualisiert 24.11.2026</p><h1>Produktvergleiche</h1><p>Mehrere Modelle nebeneinander, damit du leichter das passende findest.</p><div class="items" style="margin-top:28px"><article id="handventilatoren"><svg class="ic" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="url(#rtbo-g)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><circle cx="60" cy="46" r="36"/><path d="M60 46c-4-14 2-26 12-26 6 10 0 20-12 26zm0 0c14-4 26 2 26 12-10 6-20 0-26-12zm0 0c4 14-2 26-12 26-6-10 0-20 12-26zm0 0c-14 4-26-2-26-12 10-6 20 0 26 12z" stroke-width="5"/><path d="M60 84v26M44 112h32"/></g></svg><p class="tag">Produktvergleich mit 5 Modellen</p><h2 class="kt">Handventilatoren 2026</h2><p>Fünf Modelle für unterwegs, mit Vergleichstabelle, Kauftipps und Fazit.</p><a class="btn" href="handventilatoren.html">Zum Vergleich</a></article>
 <article id="grafikkarten"><svg class="ic" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="url(#rtbo-g)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 24v88M8 34h104v58H8"/><circle cx="40" cy="63" r="15"/><circle cx="82" cy="63" r="15"/><path d="M28 94v12h34V94"/></g></svg><p class="tag">Produktvergleich mit 3 Modellen</p><h2 class="kt">ASUS-Grafikkarten</h2><p>RTX 5060 Ti mit 8 oder 16 GB und RTX 5070: Speicher, Größe und Unterschiede.</p><a class="btn" href="grafikkarten.html">Zum Vergleich</a></article>
 <article id="pc-gehaeuse"><svg class="ic" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="url(#rtbo-g)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M30 8h62v104H30zM78 8v104M85 24h0M85 36h0"/><circle cx="54" cy="38" r="14"/><circle cx="54" cy="80" r="14"/></g></svg><p class="tag">Produktvergleich mit 3 Modellen</p><h2 class="kt">PC-Gehäuse</h2><p>Fractal Design, ARCTIC und Lian Li: Platz, Lüfter und Hinweise zum Kauf.</p><a class="btn" href="pc-gehaeuse.html">Zum Vergleich</a></article>
 </div></div></section>

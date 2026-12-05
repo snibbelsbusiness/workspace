@@ -184,6 +184,10 @@ footer .in{display:grid;gap:36px}
 .rtbo .note{display:block;background:var(--stage);padding:16px 20px;margin:24px 0 0;font-size:13px;line-height:1.55;color:var(--mute);max-width:64ch}
 .rtbo .cmp .note{background:var(--bg)}
 .rtbo .lead{color:var(--mute);margin-bottom:32px}
+/* Meta-Zeile über der h1 wie p.eyebrow in der Referenz, Einleitung darunter wie p.mute (14px) */
+.rtbo p.eyebrow{margin:0 0 8px;max-width:none;font-size:12.5px;line-height:1.65;color:var(--mute)}
+.rtbo h1+p{font-size:14px;color:var(--mute)}
+.rtbo>section:first-of-type{padding-bottom:64px}
 /* Fließtext wie p.mute in der Referenz */
 .rtbo .hero p,.rtbo section>.w>p,.rtbo section>.w>div>p{color:var(--mute)}
 .rtbo .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
@@ -197,7 +201,7 @@ footer .in{display:grid;gap:36px}
 .rtbo .btn svg{width:15px;height:15px;flex:none}
 /* Chips wie .chip.on in der Referenz (so werden sie dort angezeigt) */
 .rtbo .tag{position:static}
-.rtbo p.tag,.rtbo span.tag{display:inline-block;margin:0 0 12px;padding:7px 12px;font-size:12.5px;line-height:1.65;text-transform:none;letter-spacing:0;border:1px solid var(--cta);background:transparent;color:var(--cta)}
+.rtbo p.tag,.rtbo span.tag{display:inline-block;max-width:none;margin:0 0 12px;padding:7px 12px;font-size:12.5px;line-height:1.65;text-transform:none;letter-spacing:0;border:1px solid var(--cta);background:transparent;color:var(--cta)}
 .rtbo td.tag{border-width:0 0 1px;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
 /* Karten */
 .rtbo .items{display:grid;gap:44px 28px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
