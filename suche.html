@@ -332,7 +332,7 @@ const S=[
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // Kleinschreibung ohne Akzente; Umlaute sind als ä, a und ae findbar (Gehäuse, Gehause, Gehaeuse)
-const plain=s=>String(s).toLowerCase().replace(/ß/g,'ss').normalize('NFD').replace(/[̀-ͯ]/g,'');
+const plain=s=>String(s).toLowerCase().replace(/ß/g,'ss').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const norm=s=>plain(s)+' '+plain(String(s).toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue'));
 const q=(new URLSearchParams(location.search).get('q')||'').trim();
 const st=document.getElementById('sstatus'),ul=document.getElementById('sres'),qi=document.getElementById('q');
